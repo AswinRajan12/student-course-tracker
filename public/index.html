@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Course & Task Tracker</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>Student Course &amp; Task Tracker</h1>
+      <p>Track assignments, study modules, and deadlines using Python REST APIs and SQL.</p>
+    </header>
+
+    <section class="card">
+      <h2>Add New Task</h2>
+      <form id="task-form" class="task-form">
+        <input type="text" id="title" placeholder="Task title (e.g., Practice SQL Joins)" required />
+        <input type="text" id="course" placeholder="Course name (e.g., Database Systems)" required />
+        <input type="date" id="due-date" />
+        <button type="submit" class="btn-primary">Add Task</button>
+      </form>
+      <p id="error-msg" class="error-msg" hidden></p>
+    </section>
+
+    <section class="card">
+      <div class="list-header">
+        <h2>Course Tasks</h2>
+        <div class="filters">
+          <button class="filter-btn active" data-status="All">All</button>
+          <button class="filter-btn" data-status="Pending">Pending</button>
+          <button class="filter-btn" data-status="Completed">Completed</button>
+        </div>
+      </div>
+      <ul id="task-list" class="task-list"></ul>
+      <p id="empty-msg" class="empty-msg" hidden>No tasks yet. Add one above to get started.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
